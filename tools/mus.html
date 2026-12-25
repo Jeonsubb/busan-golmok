@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><title>mus</title><script>
+window.VT=0;const Q=[];let id=1;window.setInterval=(f,ms)=>{Q.push([0,f,ms/1000]);return id++};
+const OA=window.OfflineAudioContext;window.AudioContext=function(){const c=new OA(2,48000*(window.DUR||180),48000);Object.defineProperty(c,'currentTime',{get:()=>window.VT});c.resume=()=>Promise.resolve();window.OAC=c;return c};
+window.adv=t=>{while(window.VT<t){window.VT+=.02;for(const q of Q)if(window.VT>=q[0]+q[2]){q[0]=window.VT;q[1]()}}};
+</script><script src="mus.js"></script>
