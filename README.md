@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="readme/title.webp" width="100%" alt="게임 첫 화면. 갈매기 다리를 잡은 아이가 노을 진 광안대교 위를 날고 있다">
+  <img src="public/icon-192.png" width="84" alt="부산 골목 한 바퀴 아이콘. 불 켜진 골목 입구">
 </p>
 
 <h1 align="center">부산 골목 한 바퀴</h1>
@@ -10,10 +10,19 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/%EC%A0%9C2%ED%9A%8C_BUSAN_CONTENTS-%EA%B2%8C%EC%9E%84_%EB%B6%80%EB%AC%B8-1f3a5f?style=flat-square" alt="제2회 BUSAN CONTENTS 경진대회 게임 부문">
+  <img src="https://img.shields.io/badge/three.js-0.188-2b2b2b?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js 0.188">
+  <img src="https://img.shields.io/badge/%ED%94%8C%EB%9E%AB%ED%8F%BC-PC_%C2%B7_%EB%AA%A8%EB%B0%94%EC%9D%BC_%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-4a5568?style=flat-square" alt="플랫폼: PC, 모바일 브라우저">
+  <img src="https://img.shields.io/badge/%EC%96%B8%EC%96%B4-%ED%95%9C%EA%B5%AD%EC%96%B4_%C2%B7_%EC%98%81%EC%96%B4_%C2%B7_%EC%9D%BC%EB%B3%B8%EC%96%B4_%C2%B7_%EC%A4%91%EA%B5%AD%EC%96%B4-4a5568?style=flat-square" alt="언어: 한국어, 영어, 일본어, 중국어">
+  <img src="https://img.shields.io/badge/%EC%A7%80%EB%8F%84-OpenStreetMap_%28ODbL%29-6b7c8c?style=flat-square" alt="지도: OpenStreetMap, ODbL">
+</p>
+
+<p align="center">
   <sub>제2회 BUSAN CONTENTS 경진대회 게임 부문 출품작 · 팀 동백 (부산대학교 정보컴퓨터공학부)</sub>
 </p>
 
 <p align="center">
+  <a href="#화면">화면</a> ·
   <a href="#어떤-게임인가">어떤 게임인가</a> ·
   <a href="#골목-열두-곳">골목 열두 곳</a> ·
   <a href="#실행하기">실행하기</a> ·
@@ -21,20 +30,28 @@
   <a href="#자료와-권리">자료와 권리</a>
 </p>
 
-<table>
-  <tr>
-    <td width="50%"><img src="readme/fly.webp" alt="갈매기를 잡고 수영구에서 해운대까지 날아가는 장면"></td>
-    <td width="50%"><img src="readme/job.webp" alt="전포에서 커피를 내리고 기장시장에서 멸치를 터는 장면"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="readme/light.webp" alt="부평깡통시장 골목에 불이 켜지고 야시장이 열리는 장면"></td>
-    <td width="50%"><img src="readme/fire.webp" alt="열두 골목을 다 밝힌 뒤 광안대교에서 불꽃이 터지는 장면"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/readme/hero.jpg" width="100%" alt="게임 첫 화면. 갈매기 다리를 잡은 아이가 노을 진 광안대교 위를 날고 있다">
+</p>
 
 부산에 와 본 사람도 해운대와 광안리 뒤에 어떤 골목이 있는지는 잘 모릅니다. 지도 앱에서 골목을 찾아보면 점과 별점만 나옵니다. 그래서 오기 전에 골목을 먼저 걸어 보고, 와서는 그 가게를 찾아가게 하는 게임을 만들었습니다.
 
 PC와 스마트폰 브라우저에서 설치 없이 돌아가고, 한국어, 영어, 일본어, 중국어(번체, 간체)로 할 수 있습니다.
+
+## 화면
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/readme/night-market.jpg" alt="불을 다 켠 부평깡통시장. 꼬치와 어묵 매대 앞에 사람들이 모여 있다"><br><sub>불을 다 켠 부평깡통시장. 골목에 깡통야시장 매대가 섭니다</sub></td>
+    <td width="50%" valign="top"><img src="docs/readme/alleys.jpg" alt="골목 열두 곳의 밤 풍경을 고르는 창"><br><sub>열두 골목의 밤. 고르면 그 골목의 밤 풍경으로 바로 갑니다</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/readme/twelve-nights.jpg" alt="바다 위에서 내려다본 부산. 골목마다 불이 켜지고 있다"><br><sub>마지막 장면. 밝힌 순서대로 골목마다 불이 켜집니다</sub></td>
+    <td width="50%" valign="top"><img src="docs/readme/fireworks.jpg" alt="광안대교 위로 불꽃이 터지는 밤"><br><sub>부산에 불이 다 들어오면 광안대교에서 불꽃이 터집니다</sub></td>
+  </tr>
+</table>
+
+<sub>데스크톱(1440×900)에서 첫 화면 아래 ‘다 밝힌 부산 둘러보기’로 들어가 찍은 화면입니다.</sub>
 
 ## 어떤 게임인가
 
@@ -43,6 +60,17 @@ PC와 스마트폰 브라우저에서 설치 없이 돌아가고, 한국어, 영
 3. 골목에 들어서면 가게 불이 모두 꺼져 있습니다. 배달, 손님 찾기, 홍보 사진, 갈매기 쫓기를 거들면 한 집씩 불이 켜집니다.
 4. 여덟 집에 불이 들어오면(가게가 적은 이바구길은 네 집) 골목 전체가 밝아지고, 그 동네만의 밤 풍경이 열립니다. 한 골목에 5분쯤 걸립니다.
 5. 열두 골목을 다 밝히면 바다 위에서 내려다본 부산에 불이 차례로 켜지고 광안대교에서 불꽃이 터집니다.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="readme/fly.webp" alt="갈매기를 잡고 수영구에서 해운대까지 날아가는 장면"><br><sub>갈매기를 잡고 수영구에서 해운대까지</sub></td>
+    <td width="50%" valign="top"><img src="readme/job.webp" alt="전포에서 커피를 내리고 기장시장에서 멸치를 터는 장면"><br><sub>전포에서 커피 내리기, 기장시장에서 멸치 털기</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="readme/light.webp" alt="부평깡통시장 골목에 불이 켜지고 야시장이 열리는 장면"><br><sub>부평깡통시장에 불이 켜지고 야시장이 열리는 순간</sub></td>
+    <td width="50%" valign="top"><img src="readme/fire.webp" alt="열두 골목을 다 밝힌 뒤 광안대교에서 불꽃이 터지는 장면"><br><sub>열두 골목을 다 밝힌 뒤의 광안대교</sub></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="readme/spots.webp" width="100%" alt="명소 모형 여덟 곳">
@@ -114,27 +142,64 @@ npm run serve
 | 점프, 공중에서 한 번 더 누르면 갈매기 | <kbd>Space</kbd> | 위쪽 화살표 단추 | <kbd>B</kbd> |
 | 지도, 수첩, 사진 | <kbd>M</kbd> <kbd>B</kbd> <kbd>P</kbd> | 오른쪽 위 단추 | 시작, 선택, <kbd>Y</kbd> |
 
+<details>
+<summary>다른 방법으로 열기</summary>
+
+<br>
+
+- 포트가 쓰이고 있으면 `npm run serve -- 8080`
+- 고치면서 보기: `npm run dev` 다음 http://127.0.0.1:5199 (저장하면 바로 반영)
+- 주소 뒤에 `#bupyeong`처럼 골목 이름을 붙이면 그 골목 첫 화면이, `#all`을 붙이면 열두 골목에 불이 다 켜진 상태로 열립니다.
+- 서버 없이 파일 하나로 열거나 인터넷에 올리는 법은 [DEVELOP.md](DEVELOP.md)에 있습니다.
+
+</details>
+
 ## 어떻게 만들었나
 
-<img src="readme/map.webp" width="420" align="right" alt="게임 속 부산 지도. 빨간 점은 명소, 남색 이름표는 골목">
+```mermaid
+flowchart LR
+  A["공개 자료<br>OSM, 땅 높이, 상가정보, 명소"] --> B["tools/ 자료 스크립트<br>땅, 길, 골목, 명소 짓기"]
+  B --> C["public/data<br>city.json, alley/*.json"]
+  C --> D["src/main.js<br>three.js로 그리기"]
+  D --> E["기록은 브라우저에만<br>localStorage"]
+  D --> F["영수증 QR<br>카카오맵 길 안내"]
+```
+
+<img src="readme/map.webp" width="400" align="right" alt="게임 속 부산 지도. 빨간 점은 명소, 남색 이름표는 골목">
 
 - 3D는 [three.js](https://threejs.org) 하나로 그립니다. 캐릭터, 건물, 명소 모형은 코드로 세웠고 불러오는 3D 모델 파일이 없습니다.
 - 음악과 효과음도 음원 파일 없이 브라우저에서 바로 만듭니다. 불 켠 집이 늘수록 악기가 하나씩 더해집니다.
 - 부산 16개 구·군의 길, 건물 2만 6천여 채, 해안선은 OpenStreetMap에서, 산과 비탈은 고도 자료에서 가져왔습니다.
 - 골목은 자료로 짓습니다. 중심 좌표를 정하면 길, 건물, 경사, 간판이 공개 자료에서 만들어집니다.
 - 서버가 없습니다. 기록은 브라우저에만 저장하고, 행사 정보는 QR 주소 안에 담습니다.
-- 간판을 바꾸면 `npm run check`가 브라우저 없이 골목 열두 곳을 지어 보고, 갈 수 없는 가게나 문 앞이 막힌 가게를 찾아냅니다.
 
 <br clear="right">
 
+| 영역 | 사용 기술 |
+|---|---|
+| 3D | three.js 0.188 |
+| 소리 | Web Audio API (음원 파일 없음) |
+| 묶기 | esbuild (`src/main.js` → `public/game.js`), 파일 하나로 묶기는 `tools/single.py` |
+| 자료 만들기 | Python (numpy, Pillow, shapely, fontTools), Node.js 스크립트 |
+| 저장 | 브라우저 localStorage |
+| 길 안내 | 카카오맵 링크 |
+
 ```
-src/      게임 코드. main.js에서 시작합니다
-public/   그대로 올라가는 파일. 지도와 골목 자료, 글꼴, 그림
-tools/    자료 만들기, 점검, 시연 영상 찍는 도구
-readme/   이 문서에 쓴 그림. 모두 실제 게임 화면입니다
+src/          게임 코드. main.js에서 시작합니다
+public/       그대로 올라가는 파일. 지도와 골목 자료, 글꼴, 그림
+tools/        자료 만들기, 점검, 시연 영상 찍는 도구
+readme/       이 문서에 쓴 그림. 모두 실제 게임 화면입니다
+docs/readme/  이 문서 위쪽의 화면 캡처
 ```
 
 파일마다 무엇이 들었는지, 자료를 다시 만드는 법, 인터넷에 올리는 법은 [DEVELOP.md](DEVELOP.md)에 적었습니다.
+
+## 점검
+
+- `npm run check`: 간판을 바꾸면 브라우저 없이 골목 열두 곳을 지어 보고, 갈 수 없는 가게나 문 앞이 막힌 가게, 영어가 빠진 문장을 찾아냅니다. 7초쯤 걸립니다.
+- `tools/layout.js`: 첫 화면부터 밤 엽서까지 창을 하나씩 열어 보고 글자가 겹치거나 잘리거나 화면 밖으로 나간 곳을 돌려줍니다. 화면 크기와 언어를 바꿔 가며 돌립니다.
+- `tools/play.js`: 골목을 처음부터 끝까지 혼자 플레이합니다.
+- `tools/ear/`: 게임 소리 76가지를 맥의 소리 분류기에 들려주고, 파도가 파도로 들리는지 표로 적습니다(맥에서만).
 
 ## 자료와 권리
 
