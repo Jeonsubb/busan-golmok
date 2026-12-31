@@ -12,8 +12,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/%EC%A0%9C2%ED%9A%8C_BUSAN_CONTENTS-%EA%B2%8C%EC%9E%84_%EB%B6%80%EB%AC%B8-1f3a5f?style=flat-square" alt="제2회 BUSAN CONTENTS 경진대회 게임 부문">
   <img src="https://img.shields.io/badge/three.js-0.188-2b2b2b?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js 0.188">
-  <img src="https://img.shields.io/badge/%ED%94%8C%EB%9E%AB%ED%8F%BC-PC_%C2%B7_%EB%AA%A8%EB%B0%94%EC%9D%BC_%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-4a5568?style=flat-square" alt="플랫폼: PC, 모바일 브라우저">
-  <img src="https://img.shields.io/badge/%EC%96%B8%EC%96%B4-%ED%95%9C%EA%B5%AD%EC%96%B4_%C2%B7_%EC%98%81%EC%96%B4_%C2%B7_%EC%9D%BC%EB%B3%B8%EC%96%B4_%C2%B7_%EC%A4%91%EA%B5%AD%EC%96%B4-4a5568?style=flat-square" alt="언어: 한국어, 영어, 일본어, 중국어">
+  <img src="https://img.shields.io/badge/%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%9B%B9_%28PC%2C_%EB%AA%A8%EB%B0%94%EC%9D%BC%29-4a5568?style=flat-square" alt="플랫폼: 웹, PC와 모바일 브라우저">
+  <img src="https://img.shields.io/badge/%EC%96%B8%EC%96%B4-5%EA%B0%9C-4a5568?style=flat-square" alt="언어: 한국어, 영어, 일본어, 중국어 번체와 간체">
   <img src="https://img.shields.io/badge/%EC%A7%80%EB%8F%84-OpenStreetMap_%28ODbL%29-6b7c8c?style=flat-square" alt="지도: OpenStreetMap, ODbL">
 </p>
 
@@ -158,11 +158,11 @@ npm run serve
 
 ```mermaid
 flowchart LR
-  A["공개 자료<br>OSM, 땅 높이, 상가정보, 명소"] --> B["tools/ 자료 스크립트<br>땅, 길, 골목, 명소 짓기"]
-  B --> C["public/data<br>city.json, alley/*.json"]
-  C --> D["src/main.js<br>three.js로 그리기"]
-  D --> E["기록은 브라우저에만<br>localStorage"]
-  D --> F["영수증 QR<br>카카오맵 길 안내"]
+  A["공개 자료<br>OSM, 땅 높이<br>상가정보, 명소"] --> B["tools/<br>자료 스크립트"]
+  B --> C["public/data<br>city.json<br>alley/*.json"]
+  C --> D["src/main.js<br>three.js"]
+  D --> E["기록 저장<br>localStorage"]
+  D --> F["영수증 QR<br>카카오맵"]
 ```
 
 <img src="readme/map.webp" width="400" align="right" alt="게임 속 부산 지도. 빨간 점은 명소, 남색 이름표는 골목">
